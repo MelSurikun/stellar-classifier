@@ -4,5 +4,5 @@ scikit-learn
 matplotlib
 seaborn
 kagglehub
-# Integrante 3 (red neuronal): tensorflow   (ya viene en Colab)
+# Integrante 3 (red neuronal): torch   (ya viene en Colab)
 # Integrante 4 (ensamble, opcional): xgboost / lightgbm   (ya vienen en Colab)

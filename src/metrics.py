@@ -7,7 +7,8 @@ Una sola función de métricas para TODOS los modelos:
                 variante="con_z", particion="val")
 
 `y_pred` puede ser un vector de clases (0/1/2 o "GALAXY"/...) o una matriz de
-probabilidades (salida softmax de Keras): en ese caso se toma el argmax.
+probabilidades (`predict_proba`) o de logits (salida de la red en PyTorch, como
+arreglo de NumPy): en ese caso se toma el argmax de cada fila.
 
 Cada llamada guarda (sin duplicar) una fila en resultados/metricas.csv y tres
 en resultados/metricas_por_clase.csv, para que el Integrante 5 arme la tabla
