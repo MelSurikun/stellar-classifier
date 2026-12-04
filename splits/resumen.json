@@ -1,0 +1,35 @@
+{
+  "semilla": 42,
+  "filas_totales": 99999,
+  "clases": [
+    "GALAXY",
+    "QSO",
+    "STAR"
+  ],
+  "particiones": {
+    "train": {
+      "n": 69999,
+      "por_clase": {
+        "GALAXY": 41611,
+        "QSO": 13273,
+        "STAR": 15115
+      }
+    },
+    "val": {
+      "n": 15000,
+      "por_clase": {
+        "GALAXY": 8917,
+        "QSO": 2844,
+        "STAR": 3239
+      }
+    },
+    "test": {
+      "n": 15000,
+      "por_clase": {
+        "GALAXY": 8917,
+        "QSO": 2844,
+        "STAR": 3239
+      }
+    }
+  }
+}
